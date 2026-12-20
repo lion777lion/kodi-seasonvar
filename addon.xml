@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.seasonwar" name="Seasonvar" version="0.2.11" provider-name="Local fork">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests" version="2.12.4"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Browse Seasonvar shows, favorites and new episodes.</summary>
+    <description lang="en_GB">Seasonvar for Kodi. Based on the original Seasonvar add-on by weirdgiraffe (2017), distributed under the MIT License.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>icon.png</icon></assets>
+    <language>ru</language>
+  </extension>
+</addon>

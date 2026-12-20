@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings version="1">
+  <section id="plugin.video.seasonwar">
+    <category id="account" label="30000">
+      <group id="1">
+        <setting id="login" type="string" label="30001">
+          <level>0</level><default/><constraints><allowempty>true</allowempty></constraints>
+          <control type="edit" format="string"/>
+        </setting>
+        <setting id="password" type="string" label="30002">
+          <level>0</level><default/><constraints><allowempty>true</allowempty></constraints>
+          <control type="edit" format="string"><hidden>true</hidden></control>
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>
