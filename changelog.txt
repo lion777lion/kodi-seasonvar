@@ -53,3 +53,4 @@ Inline playlists, encoded MP4 paths, account settings, resume lists and episode 
 
 version 0.2.11
 Seasonvar, English interface, local icons, native selectors, shared metadata cache.
+\nversion 0.3.0\nEpisode progress, resume and automatic Seasonvar marks at 75 percent. Season is a folder.\n
