@@ -10,7 +10,7 @@ import xbmc
 import xbmcgui
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'resources', 'site-packages'))
-from seasonvar import metadata, progress
+from seasonvar import discovery, metadata, progress
 from seasonvar.requester import Requester, ServiceError
 
 
@@ -34,14 +34,20 @@ def fetch_one(client):
 def network(queue):
     client = Requester(public=True)
     delay = 1
+    scan = None
     while True:
         try:
             item = queue.get(timeout=delay)
         except Empty:
             try:
-                delay = fetch_one(client)
-            except (sqlite3.Error, OSError, ValueError):
-                delay = 15
+                scan = discovery.step(scan)
+                delay = 1 if scan is not None else fetch_one(client)
+            except (ServiceError, sqlite3.Error, OSError, ValueError, RuntimeError,
+                    TypeError, KeyError) as exc:
+                xbmc.log('[Seasonvar] Background check failed: ' + type(exc).__name__,
+                         xbmc.LOGWARNING)
+                scan = None
+                delay = 5
             continue
         if item is None:
             return

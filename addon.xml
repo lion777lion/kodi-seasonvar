@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="plugin.video.seasonwar" name="Seasonvar" version="0.3.1" provider-name="Local fork">
+<addon id="plugin.video.seasonwar" name="Seasonvar" version="0.3.2" provider-name="Local fork">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.requests" version="2.12.4"/>
